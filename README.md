@@ -53,7 +53,7 @@
 
 <div align="center">
   <img src="https://github-readme-stats.shion.dev/api?username=madebysin313&theme=dark&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats" height="190"/>
-  <img src="https://streak-stats.demolab.com/?user=madebysin313&theme=dark&hide_border=false" alt="GitHub Streak" height="190"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=madebysin313&theme=dark&hide_border=false" alt="GitHub Streak" height="190"/>
   <br><br>
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=madebysin313&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages"/>
 </div>
