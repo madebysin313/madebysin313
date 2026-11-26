@@ -4,7 +4,7 @@
 
 ### 🎓 Informatics Student | Passionate about Data Mining & Cyber Security
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/farhan-n-0693ba277/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/farhann13)
 
 [![](https://komarev.com/ghpvc/?username=madebysin313&icon=0&color=0&label=Profile+Views)](https://visitcount.itsvg.in)
 
